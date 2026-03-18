@@ -1,0 +1,45 @@
+# 🧠 System Overview
+
+OpenLedger Lite is built using:
+
+* PHP (PDO)
+* MySQL
+* Tailwind CSS
+* Chart.js
+
+---
+
+## 🏗️ Architecture
+
+The system follows a simple modular structure:
+
+* Authentication module
+* Dashboard module
+* Income module
+* Expense module
+
+---
+
+## 🔄 Data Flow
+
+1. User logs in
+2. User records income or expenses
+3. Data is stored in database
+4. Dashboard aggregates and visualizes data
+
+---
+
+## 📊 Core Features
+
+* Financial tracking
+* Dynamic category/source creation
+* Dashboard analytics
+* Date filtering
+
+---
+
+## 🔐 Security
+
+* Password hashing
+* Session-based authentication
+* Prepared statements (PDO)
