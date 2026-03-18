@@ -59,5 +59,5 @@ Feel free to fork, improve, and submit pull requests.
 
 ## 🔗 Repository
 
-👉 https://github.com/YOUR_USERNAME/openledger-lite
+👉 https://github.com/kettalevi/openledger-lite
 
